@@ -10,7 +10,7 @@
 
 ## Overview
 
-![](.\images\Framework.jpg)
+![](images/Framework.jpg)
 
 Our study puts forth a coarse-to-fine, diagnostic-guided method for instruction data curation to simultaneously maintain data quality, diversity, and distributional consistency by explicitly disentangling semantic redundancy from quality defects. We target a specific category of training instances designated as "fixable" samples—data fragments that retain core semantic value but exhibit localized deficiencies. At the heart of our research is the hypothesis that instruction data quality is not a binary "usable" versus "unusable" state, but rather a multi-state structure where valuable yet imperfect data can be repaired rather than simply discarded or uniformly rewritten.
 
