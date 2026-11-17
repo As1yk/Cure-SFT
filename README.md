@@ -1,4 +1,4 @@
-# Cure-SFT: Diagnostic-Guided Data Curation for Instruction Tuning
+# Cure-SFT: Diagnostic-Guided Data Curation for Instruction Tuning （ICML 2026）
 
 <div align="center">
 
@@ -161,6 +161,21 @@ python src/eval/eval_generation.py --dataset vicuna_eval.jsonl
 python src/eval/generate_alpaca.py
 ```
 
+## Citation
 
+If you find our work useful in your research, please consider citing our paper:
+
+```bibtex
+@InProceedings{pmlr-v306-fu26f,
+  title     = {Cure-{SFT}: Diagnostic-Guided Data Curation for Instruction Tuning},
+  author    = {Fu, Yuankang and Gong, Xinrong and Gong, Chen and Zhang, Tong and Yang, Kaixiang},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages     = {31833--31853},
+  year      = {2026},
+  volume    = {306},
+  series    = {Proceedings of Machine Learning Research},
+  month     = {06--11 Jul},
+}
+```
 
 
