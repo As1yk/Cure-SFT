@@ -21,9 +21,9 @@ CONFIGS = {
 }
 
 CURRENT_CFG = CONFIGS[EXPERIMENT_MODE]
-print(f"\n🚀 Starting Experiment: {EXPERIMENT_MODE}")
-print(f"📂 Data: {CURRENT_CFG['data_file']}")
-print(f"💾 Output: {CURRENT_CFG['output_dir']}\n")
+print(f"\nStarting Experiment: {EXPERIMENT_MODE}")
+print(f"Data: {CURRENT_CFG['data_file']}")
+print(f"Output: {CURRENT_CFG['output_dir']}\n")
 
 
 if not os.path.exists(CURRENT_CFG['output_dir']):
@@ -80,7 +80,7 @@ def formatting_prompts_func(examples):
 dataset = load_dataset("json", data_files=CURRENT_CFG['data_file'], split="train")
 dataset = dataset.map(formatting_prompts_func, batched = True)
 
-print(f"✅ Loaded {len(dataset)} samples.")
+print(f"Loaded {len(dataset)} samples.")
 
 
 class LossLoggerCallback(TrainerCallback):
@@ -103,7 +103,7 @@ class LossLoggerCallback(TrainerCallback):
 
 
 log_file = os.path.join(CURRENT_CFG['output_dir'], "training_loss.jsonl")
-print(f"📝 Logging training loss to: {log_file}")
+print(f"Logging training loss to: {log_file}")
 
 
 trainer = SFTTrainer(
@@ -133,10 +133,10 @@ trainer = SFTTrainer(
     ),
 )
 
-print("🔥 Training Start...")
+print("Training Start...")
 trainer_stats = trainer.train()
 
-print("💾 Saving Model...")
+print("Saving Model...")
 model.save_pretrained(CURRENT_CFG['output_dir'])
 tokenizer.save_pretrained(CURRENT_CFG['output_dir'])
-print(f"✅ Done! Check logs at: {log_file}")
+print(f"Done! Check logs at: {log_file}")
